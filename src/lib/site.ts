@@ -2,6 +2,7 @@
 // buttons and rows for missing links are hidden rather than pointing at made-up URLs.
 import agricultureAsset from "@/assets/agriculture.jpg.asset.json";
 import campuscartAsset from "@/assets/campuscart.jpg.asset.json";
+import resumeAsset from "@/assets/Kottu-Akshara-Resume.pdf.asset.json";
 
 export const links: {
   linkedin: string | null;
@@ -10,7 +11,7 @@ export const links: {
 } = {
   linkedin: "https://www.linkedin.com/in/akshara-kottu-a3a0182b7",
   github: "https://github.com/Akshara0246",
-  resume: null,
+  resume: resumeAsset.url,
 };
 
 export const profile = {
