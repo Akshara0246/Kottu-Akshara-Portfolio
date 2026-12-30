@@ -61,14 +61,14 @@ const techIcons: { Icon: IconType; label: string; className: string; delay: numb
   { Icon: SiReact, label: "React", className: "left-1/2 -top-3 -translate-x-1/2", delay: 0 },
   { Icon: SiPython, label: "Python", className: "left-0 top-[18%]", delay: 0.6 },
   { Icon: SiDjango, label: "Django", className: "right-0 top-[18%]", delay: 1.2 },
-  { Icon: SiJavascript, label: "JavaScript", className: "left-[2%] bottom-[14%]", delay: 1.8 },
-  { Icon: SiMysql, label: "MySQL", className: "right-[2%] bottom-[14%]", delay: 2.4 },
+  { Icon: SiJavascript, label: "JavaScript", className: "left-[2%] bottom-[2%] sm:bottom-[14%]", delay: 1.8 },
+  { Icon: SiMysql, label: "MySQL", className: "right-[2%] bottom-[2%] sm:bottom-[14%]", delay: 2.4 },
 ];
 
 const infoCards = [
-  { label: "Python Developer", className: "-left-2 top-[46%] sm:-left-10", delay: 0.3 },
-  { label: "CSE Student", className: "-right-2 top-[50%] sm:-right-8", delay: 1 },
-  { label: "Problem Solver", className: "left-1/2 -bottom-4 -translate-x-1/2", delay: 1.7 },
+  { label: "Python Developer", className: "-left-3 top-[63%] sm:-left-10 sm:top-[46%]", delay: 0.3 },
+  { label: "CSE Student", className: "-right-3 top-[63%] sm:-right-8 sm:top-[50%]", delay: 1 },
+  { label: "Problem Solver", className: "left-1/2 -bottom-6 -translate-x-1/2 sm:-bottom-4", delay: 1.7 },
 ];
 
 function Portrait() {
@@ -87,7 +87,7 @@ function Portrait() {
           <span
             role="img"
             aria-label="Kottu Akshara monogram"
-            className="text-gradient font-display relative text-7xl font-extrabold sm:text-8xl"
+            className="text-gradient font-display relative text-6xl font-extrabold sm:text-8xl"
           >
             KA
           </span>
